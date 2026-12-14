@@ -48,6 +48,13 @@ return {
           },
         },
       },
+      image = {
+        enabled = true,
+        doc = {
+          enabled = true, -- 允许在 Markdown 文档中直接内嵌渲染图片
+          inline = true,
+        },
+      },
     },
   },
 }
